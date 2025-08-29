@@ -1,0 +1,5 @@
+{
+  "name": "My Lessons",
+  "description": "An application for students to manage their study notes, upload lessons and images, and use AI-powered tools to generate multiple-choice questions, receive feedback, and analyze performance.",
+  "requestFramePermissions": []
+}
